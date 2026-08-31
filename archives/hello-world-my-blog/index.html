@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  
+  
+  <title>Hello World — 我的博客启航 | sek27 Blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="欢迎来到我的博客！这是用 Hexo + GitHub Pages 搭建的第一篇文章。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hello World — 我的博客启航">
+<meta property="og:url" content="https://sek27.github.io/archives/hello-world-my-blog/index.html">
+<meta property="og:site_name" content="sek27 Blog">
+<meta property="og:description" content="欢迎来到我的博客！这是用 Hexo + GitHub Pages 搭建的第一篇文章。">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-08-31T04:00:00.000Z">
+<meta property="article:modified_time" content="2026-08-31T03:51:06.807Z">
+<meta property="article:author" content="sek27">
+<meta property="article:tag" content="暑培">
+<meta property="article:tag" content="随记">
+<meta name="twitter:card" content="summary">
+  
+    <link rel="alternate" href="/atom.xml" title="sek27 Blog" type="application/atom+xml">
+  
+  
+    <link rel="shortcut icon" href="/favicon.png">
+  
+  
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+    
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
+
+  
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+<body>
+  <div id="container">
+    <div id="wrap">
+      <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/" id="logo">sek27 Blog</a>
+      </h1>
+      
+        <h2 id="subtitle-wrap">
+          <a href="/" id="subtitle">科协暑培第14讲作业</a>
+        </h2>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/">Home</a>
+        
+          <a class="main-nav-link" href="/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+          <a class="nav-icon" href="/atom.xml" title="RSS 订阅"><span class="fa fa-rss"></span></a>
+        
+        <a class="nav-icon nav-search-btn" title="搜索"><span class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="搜索"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="https://sek27.github.io"></form>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <div class="outer">
+        <section id="main"><article id="post-hello-world-my-blog" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/archives/hello-world-my-blog/" class="article-date">
+  <time class="dt-published" datetime="2026-08-31T04:00:00.000Z" itemprop="datePublished">2026-08-31</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      Hello World — 我的博客启航
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <p>欢迎来到我的博客！这是用 <strong>Hexo + GitHub Pages</strong> 搭建的第一篇文章。</p>
+<span id="more"></span>
+
+<h2 id="为什么写博客"><a href="#为什么写博客" class="headerlink" title="为什么写博客"></a>为什么写博客</h2><p>这是清华科协 2026 暑培第十四讲的作业：用 Hexo 在本地撰写 Markdown，通过 Git 推送到 GitHub，再借助 GitHub Actions 自动构建发布到 GitHub Pages。整个流程走完，就拥有了一个免费、无服务器、可版本化追溯的个人网站。</p>
+<h2 id="搭建过程中踩的坑"><a href="#搭建过程中踩的坑" class="headerlink" title="搭建过程中踩的坑"></a>搭建过程中踩的坑</h2><ol>
+<li><strong>部署方式的选择</strong>：老教程多用 <code>hexo-deployer-git</code> 插件直接 push 静态文件，而现在更推荐 <strong>GitHub Actions 工作流</strong>——推源码到 main 分支，Actions 自动 <code>hexo generate</code> 并发布到 <code>gh-pages</code> 分支，本地不用装部署插件。</li>
+<li><strong>CRLF 换行符</strong>：Windows 下 Git 默认把 LF 转 CRLF，对 Hexo 无影响，但提交前最好配置 <code>core.autocrlf</code> 一致，避免 Markdown 渲染出多余空行。</li>
+<li><strong>主题选择</strong>：默认 Landscape 主题已经够用，进阶可以换 Butterfly &#x2F; Stellar 等。</li>
+</ol>
+<h2 id="后续计划"><a href="#后续计划" class="headerlink" title="后续计划"></a>后续计划</h2><ul>
+<li><input checked="" disabled="" type="checkbox"> Hexo 本地初始化</li>
+<li><input checked="" disabled="" type="checkbox"> 写第一篇文章</li>
+<li><input disabled="" type="checkbox"> 推送到 GitHub，配置 Pages</li>
+<li><input disabled="" type="checkbox"> 换一个更好看的主题</li>
+<li><input disabled="" type="checkbox"> 记录暑培每一讲的学习笔记</li>
+</ul>
+<blockquote>
+<p>博客的意义不在于有人看，而在于把学过的东西重新讲一遍。——写给自己</p>
+</blockquote>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://sek27.github.io/archives/hello-world-my-blog/" data-id="cuidtDEz7R3pCDBxCgZBkGMWp" data-title="Hello World — 我的博客启航" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%9A%91%E5%9F%B9/" rel="tag">暑培</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E9%9A%8F%E8%AE%B0/" rel="tag">随记</a></li></ul>
+
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+    <a href="/archives/shupei-summary/" id="article-nav-newer" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">前一篇</strong>
+      <div class="article-nav-title">
+        
+          科协暑培学习小结 — 从 Linux 到全栈部署
+        
+      </div>
+    </a>
+  
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签</h3>
+    <div class="widget">
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E5%85%A8%E6%A0%88/" rel="tag">全栈</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E5%AD%A6%E4%B9%A0%E6%80%BB%E7%BB%93/" rel="tag">学习总结</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%9A%91%E5%9F%B9/" rel="tag">暑培</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E9%9A%8F%E8%AE%B0/" rel="tag">随记</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签云</h3>
+    <div class="widget tagcloud">
+      <a href="/tags/%E5%85%A8%E6%A0%88/" style="font-size: 10px;">全栈</a> <a href="/tags/%E5%AD%A6%E4%B9%A0%E6%80%BB%E7%BB%93/" style="font-size: 10px;">学习总结</a> <a href="/tags/%E6%9A%91%E5%9F%B9/" style="font-size: 20px;">暑培</a> <a href="/tags/%E9%9A%8F%E8%AE%B0/" style="font-size: 10px;">随记</a>
+    </div>
+  </div>
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">归档</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/08/">八月 2026</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">最新文章</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/archives/shupei-summary/">科协暑培学习小结 — 从 Linux 到全栈部署</a>
+          </li>
+        
+          <li>
+            <a href="/archives/hello-world-my-blog/">Hello World — 我的博客启航</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 sek27<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/" class="mobile-nav-link">Home</a>
+  
+    <a href="/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>

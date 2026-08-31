@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  
+  
+  <title>科协暑培学习小结 — 从 Linux 到全栈部署 | sek27 Blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="这是 2026 年科协暑期培训的学习记录。短短几讲，从命令行一直走到了云端部署，收获远超预期。 学了什么第2讲 Git + Linux：版本控制的「暂存-提交」两阶段模型，Linux 文件权限的 10 位编码（rwxr-xr-x），还有 man find | grep 这种管道组合拳——原来查手册不用一页页翻。 第3-6讲 .NET：跟着 workshop 一步步搭出了带依赖注入、EF Core">
+<meta property="og:type" content="article">
+<meta property="og:title" content="科协暑培学习小结 — 从 Linux 到全栈部署">
+<meta property="og:url" content="https://sek27.github.io/archives/shupei-summary/index.html">
+<meta property="og:site_name" content="sek27 Blog">
+<meta property="og:description" content="这是 2026 年科协暑期培训的学习记录。短短几讲，从命令行一直走到了云端部署，收获远超预期。 学了什么第2讲 Git + Linux：版本控制的「暂存-提交」两阶段模型，Linux 文件权限的 10 位编码（rwxr-xr-x），还有 man find | grep 这种管道组合拳——原来查手册不用一页页翻。 第3-6讲 .NET：跟着 workshop 一步步搭出了带依赖注入、EF Core">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-08-31T14:40:00.000Z">
+<meta property="article:modified_time" content="2026-08-31T15:52:36.709Z">
+<meta property="article:author" content="sek27">
+<meta property="article:tag" content="全栈">
+<meta property="article:tag" content="学习总结">
+<meta property="article:tag" content="暑培">
+<meta name="twitter:card" content="summary">
+  
+    <link rel="alternate" href="/atom.xml" title="sek27 Blog" type="application/atom+xml">
+  
+  
+    <link rel="shortcut icon" href="/favicon.png">
+  
+  
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+    
+<link rel="stylesheet" href="/fancybox/jquery.fancybox.min.css">
+
+  
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+<body>
+  <div id="container">
+    <div id="wrap">
+      <header id="header">
+  <div id="banner"></div>
+  <div id="header-outer" class="outer">
+    <div id="header-title" class="inner">
+      <h1 id="logo-wrap">
+        <a href="/" id="logo">sek27 Blog</a>
+      </h1>
+      
+        <h2 id="subtitle-wrap">
+          <a href="/" id="subtitle">科协暑培第14讲作业</a>
+        </h2>
+      
+    </div>
+    <div id="header-inner" class="inner">
+      <nav id="main-nav">
+        <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+        
+          <a class="main-nav-link" href="/">Home</a>
+        
+          <a class="main-nav-link" href="/archives">Archives</a>
+        
+      </nav>
+      <nav id="sub-nav">
+        
+        
+          <a class="nav-icon" href="/atom.xml" title="RSS 订阅"><span class="fa fa-rss"></span></a>
+        
+        <a class="nav-icon nav-search-btn" title="搜索"><span class="fa fa-search"></span></a>
+      </nav>
+      <div id="search-form-wrap">
+        <form action="//google.com/search" method="get" accept-charset="UTF-8" class="search-form"><input type="search" name="q" class="search-form-input" placeholder="搜索"><button type="submit" class="search-form-submit">&#xF002;</button><input type="hidden" name="sitesearch" value="https://sek27.github.io"></form>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <div class="outer">
+        <section id="main"><article id="post-shupei-summary" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+  <div class="article-meta">
+    <a href="/archives/shupei-summary/" class="article-date">
+  <time class="dt-published" datetime="2026-08-31T14:40:00.000Z" itemprop="datePublished">2026-08-31</time>
+</a>
+    
+  </div>
+  <div class="article-inner">
+    
+    
+      <header class="article-header">
+        
+  
+    <h1 class="p-name article-title" itemprop="headline name">
+      科协暑培学习小结 — 从 Linux 到全栈部署
+    </h1>
+  
+
+      </header>
+    
+    <div class="e-content article-entry" itemprop="articleBody">
+      
+        <p>这是 2026 年科协暑期培训的学习记录。短短几讲，从命令行一直走到了云端部署，收获远超预期。</p>
+<h2 id="学了什么"><a href="#学了什么" class="headerlink" title="学了什么"></a>学了什么</h2><p><strong>第2讲 Git + Linux</strong>：版本控制的「暂存-提交」两阶段模型，Linux 文件权限的 10 位编码（<code>rwxr-xr-x</code>），还有 <code>man find | grep</code> 这种管道组合拳——原来查手册不用一页页翻。</p>
+<p><strong>第3-6讲 .NET</strong>：跟着 workshop 一步步搭出了带依赖注入、EF Core 的后端服务，体会到「约定优于配置」的威力。</p>
+<p><strong>第8讲 Docker</strong>：印象最深的是「运行时数据与镜像解耦」——镜像只装编译产物，输入输出走 bind mount，删掉容器数据不丢。踩了个 CRLF 换行的坑，转 LF 后 36 项验证一次通过。</p>
+<p><strong>第9-13讲 Web 全栈</strong>：从 Hasura 建表配权限，到 Express 写 JWT 鉴权路由，再到 React 组件自动保存。我选做的「便签纸」功能把三层串了起来——数据库行级安全（仅自己可见）+ 后端 upsert + 前端防抖自动保存。</p>
+<p><strong>第14讲 部署</strong>：就是你现在看到的这个博客——Hexo 生成静态站，推到 GitHub Pages。</p>
+<h2 id="最大的体会"><a href="#最大的体会" class="headerlink" title="最大的体会"></a>最大的体会</h2><p>环境配置永远比写代码耗时。CRLF 换行、sudo 权限、网络断流……这些「非功能性」的坑，才是真正考验工程能力的地方。</p>
+<p>下一站：硬件大赛见。</p>
+
+      
+    </div>
+    <footer class="article-footer">
+      <a data-url="https://sek27.github.io/archives/shupei-summary/" data-id="cuido8lKx-rP2u9ka5pQu2ano" data-title="科协暑培学习小结 — 从 Linux 到全栈部署" class="article-share-link"><span class="fa fa-share">分享</span></a>
+      
+      
+      
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E5%85%A8%E6%A0%88/" rel="tag">全栈</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E5%AD%A6%E4%B9%A0%E6%80%BB%E7%BB%93/" rel="tag">学习总结</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/%E6%9A%91%E5%9F%B9/" rel="tag">暑培</a></li></ul>
+
+    </footer>
+  </div>
+  
+    
+<nav id="article-nav">
+  
+  
+    <a href="/archives/hello-world-my-blog/" id="article-nav-older" class="article-nav-link-wrap">
+      <strong class="article-nav-caption">后一篇</strong>
+      <div class="article-nav-title">Hello World — 我的博客启航</div>
+    </a>
+  
+</nav>
+
+  
+</article>
+
+
+</section>
+        
+          <aside id="sidebar">
+  
+    
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签</h3>
+    <div class="widget">
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E5%85%A8%E6%A0%88/" rel="tag">全栈</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E5%AD%A6%E4%B9%A0%E6%80%BB%E7%BB%93/" rel="tag">学习总结</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E6%9A%91%E5%9F%B9/" rel="tag">暑培</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E9%9A%8F%E8%AE%B0/" rel="tag">随记</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">标签云</h3>
+    <div class="widget tagcloud">
+      <a href="/tags/%E5%85%A8%E6%A0%88/" style="font-size: 10px;">全栈</a> <a href="/tags/%E5%AD%A6%E4%B9%A0%E6%80%BB%E7%BB%93/" style="font-size: 10px;">学习总结</a> <a href="/tags/%E6%9A%91%E5%9F%B9/" style="font-size: 20px;">暑培</a> <a href="/tags/%E9%9A%8F%E8%AE%B0/" style="font-size: 10px;">随记</a>
+    </div>
+  </div>
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">归档</h3>
+    <div class="widget">
+      <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/08/">八月 2026</a></li></ul>
+    </div>
+  </div>
+
+
+  
+    
+  <div class="widget-wrap">
+    <h3 class="widget-title">最新文章</h3>
+    <div class="widget">
+      <ul>
+        
+          <li>
+            <a href="/archives/shupei-summary/">科协暑培学习小结 — 从 Linux 到全栈部署</a>
+          </li>
+        
+          <li>
+            <a href="/archives/hello-world-my-blog/">Hello World — 我的博客启航</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+
+  
+</aside>
+        
+      </div>
+      <footer id="footer">
+  
+  <div class="outer">
+    <div id="footer-info" class="inner">
+      
+      &copy; 2026 sek27<br>
+      Powered by <a href="https://hexo.io/" target="_blank">Hexo</a>
+    </div>
+  </div>
+</footer>
+
+    </div>
+    <nav id="mobile-nav">
+  
+    <a href="/" class="mobile-nav-link">Home</a>
+  
+    <a href="/archives" class="mobile-nav-link">Archives</a>
+  
+</nav>
+    
+
+
+<script src="/js/jquery-3.6.4.min.js"></script>
+
+
+
+  
+<script src="/fancybox/jquery.fancybox.min.js"></script>
+
+
+
+
+<script src="/js/script.js"></script>
+
+
+
+
+
+  </div>
+</body>
+</html>
